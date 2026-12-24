@@ -1,0 +1,13 @@
+{
+  "repository_id": "7c13f6fbddff55ec90eb52ef99d4ad0d",
+  "branch": "master",
+  "source_commit_sha": "f1be63194f790f3aac5cee45be784e8d20475bb8",
+  "generator_name": "codewiki",
+  "generator_version": "2.0.0",
+  "configuration_version": "codewiki-2.0.0-aep-local-1-provider-copilot-scope-943a6f1b",
+  "schema_version": "aep-wiki-1",
+  "generated_at": "2026-12-24T06:08:15.595936Z",
+  "validation_profile_version": "local-wiki-1",
+  "validation_status": "PASSED",
+  "artifact_location": "/Users/cmr/GitSynamedia/AI/aep-e2e-run/output/7c13f6fbddff55ec90eb52ef99d4ad0d/master/f1be63194f790f3aac5cee45be784e8d20475bb8"
+}

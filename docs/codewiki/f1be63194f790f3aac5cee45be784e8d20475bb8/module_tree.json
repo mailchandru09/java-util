@@ -1,0 +1,45 @@
+{
+  "cache_strategies": {
+    "path": "src/main/java/com/cedarsoftware/util/cache",
+    "components": [
+      "src/main/java/com/cedarsoftware/util/cache/LockingLRUCacheStrategy.java::Node",
+      "src/main/java/com/cedarsoftware/util/cache/LockingLRUCacheStrategy.java::LockingLRUCacheStrategy",
+      "src/main/java/com/cedarsoftware/util/cache/ThreadedLRUCacheStrategy.java::Node",
+      "src/main/java/com/cedarsoftware/util/cache/ThreadedLRUCacheStrategy.java::ThreadedLRUCacheStrategy"
+    ]
+  },
+  "geometry": {
+    "path": "src/main/java/com/cedarsoftware/util/geom",
+    "components": [
+      "src/main/java/com/cedarsoftware/util/geom/Color.java::Color",
+      "src/main/java/com/cedarsoftware/util/geom/Dimension.java::Dimension",
+      "src/main/java/com/cedarsoftware/util/geom/Insets.java::Insets",
+      "src/main/java/com/cedarsoftware/util/geom/Point.java::Point",
+      "src/main/java/com/cedarsoftware/util/geom/Rectangle.java::Rectangle"
+    ]
+  },
+  "internal": {
+    "path": "src/main/java/com/cedarsoftware/util/internal",
+    "components": [],
+    "children": {
+      "decimal_formatting": {
+        "path": "src/main/java/com/cedarsoftware/util/internal",
+        "components": [
+          "src/main/java/com/cedarsoftware/util/internal/DoubleDecimal.java::DoubleDecimal",
+          "src/main/java/com/cedarsoftware/util/internal/FloatDecimal.java::FloatDecimal",
+          "src/main/java/com/cedarsoftware/util/internal/PrintedDecimal.java::PrintedDecimal",
+          "src/main/java/com/cedarsoftware/util/internal/CharBufScratch.java::CharBufScratch"
+        ]
+      },
+      "concurrency_and_arrays": {
+        "path": "src/main/java/com/cedarsoftware/util/internal",
+        "components": [
+          "src/main/java/com/cedarsoftware/util/internal/KeyedLoads.java::KeyedLoads",
+          "src/main/java/com/cedarsoftware/util/internal/KeyedLoads.java::Flight",
+          "src/main/java/com/cedarsoftware/util/internal/KeyedLoads.java::Load",
+          "src/main/java/com/cedarsoftware/util/internal/VectorizedArrays.java::VectorizedArrays"
+        ]
+      }
+    }
+  }
+}

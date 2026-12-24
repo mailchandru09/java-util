@@ -1,0 +1,174 @@
+{
+  "manifest_version": "1",
+  "repository_id": "7c13f6fbddff55ec90eb52ef99d4ad0d",
+  "repository_url": "/Users/cmr/GitSynamedia/AI/util-codebase/java-util",
+  "branch": "master",
+  "source_commit_sha": "f1be63194f790f3aac5cee45be784e8d20475bb8",
+  "generator_name": "codewiki",
+  "generator_version": "2.0.0",
+  "configuration_version": "codewiki-2.0.0-aep-local-1-provider-copilot-scope-943a6f1b",
+  "schema_version": "aep-wiki-1",
+  "generated_at": "2026-12-24T06:08:15.595936Z",
+  "documents": [
+    "cache_strategies.md",
+    "concurrency_and_arrays.md",
+    "decimal_formatting.md",
+    "geometry.md",
+    "internal.md",
+    "overview.md"
+  ],
+  "component_count": 174,
+  "module_count": 3,
+  "module_tree": {
+    "cache_strategies": {
+      "path": "src/main/java/com/cedarsoftware/util/cache",
+      "components": [
+        "src/main/java/com/cedarsoftware/util/cache/LockingLRUCacheStrategy.java::Node",
+        "src/main/java/com/cedarsoftware/util/cache/LockingLRUCacheStrategy.java::LockingLRUCacheStrategy",
+        "src/main/java/com/cedarsoftware/util/cache/ThreadedLRUCacheStrategy.java::Node",
+        "src/main/java/com/cedarsoftware/util/cache/ThreadedLRUCacheStrategy.java::ThreadedLRUCacheStrategy"
+      ]
+    },
+    "geometry": {
+      "path": "src/main/java/com/cedarsoftware/util/geom",
+      "components": [
+        "src/main/java/com/cedarsoftware/util/geom/Color.java::Color",
+        "src/main/java/com/cedarsoftware/util/geom/Dimension.java::Dimension",
+        "src/main/java/com/cedarsoftware/util/geom/Insets.java::Insets",
+        "src/main/java/com/cedarsoftware/util/geom/Point.java::Point",
+        "src/main/java/com/cedarsoftware/util/geom/Rectangle.java::Rectangle"
+      ]
+    },
+    "internal": {
+      "path": "src/main/java/com/cedarsoftware/util/internal",
+      "components": [],
+      "children": {
+        "decimal_formatting": {
+          "path": "src/main/java/com/cedarsoftware/util/internal",
+          "components": [
+            "src/main/java/com/cedarsoftware/util/internal/DoubleDecimal.java::DoubleDecimal",
+            "src/main/java/com/cedarsoftware/util/internal/FloatDecimal.java::FloatDecimal",
+            "src/main/java/com/cedarsoftware/util/internal/PrintedDecimal.java::PrintedDecimal",
+            "src/main/java/com/cedarsoftware/util/internal/CharBufScratch.java::CharBufScratch"
+          ]
+        },
+        "concurrency_and_arrays": {
+          "path": "src/main/java/com/cedarsoftware/util/internal",
+          "components": [
+            "src/main/java/com/cedarsoftware/util/internal/KeyedLoads.java::KeyedLoads",
+            "src/main/java/com/cedarsoftware/util/internal/KeyedLoads.java::Flight",
+            "src/main/java/com/cedarsoftware/util/internal/KeyedLoads.java::Load",
+            "src/main/java/com/cedarsoftware/util/internal/VectorizedArrays.java::VectorizedArrays"
+          ]
+        }
+      }
+    }
+  },
+  "artifact_metadata": {
+    "repository_id": "7c13f6fbddff55ec90eb52ef99d4ad0d",
+    "repository_url": "/Users/cmr/GitSynamedia/AI/util-codebase/java-util",
+    "branch": "master",
+    "source_commit_sha": "f1be63194f790f3aac5cee45be784e8d20475bb8",
+    "repository_name": "repo",
+    "session_id": "0e79debff4f3"
+  },
+  "model_usage": [
+    {
+      "model": "claude-sonnet-5.5",
+      "provider": "copilot",
+      "input_tokens": 5397,
+      "output_tokens": 1083,
+      "duration_ms": 10882,
+      "attempts": 1
+    },
+    {
+      "model": "claude-sonnet-5.5",
+      "provider": "copilot",
+      "input_tokens": 25755,
+      "output_tokens": 2744,
+      "duration_ms": 22347,
+      "attempts": 1
+    },
+    {
+      "model": "claude-sonnet-5.5",
+      "provider": "copilot",
+      "input_tokens": 10739,
+      "output_tokens": 1615,
+      "duration_ms": 15423,
+      "attempts": 1
+    },
+    {
+      "model": "claude-sonnet-5.5",
+      "provider": "copilot",
+      "input_tokens": 19446,
+      "output_tokens": 2475,
+      "duration_ms": 20979,
+      "attempts": 1
+    },
+    {
+      "model": "claude-sonnet-5.5",
+      "provider": "copilot",
+      "input_tokens": 12291,
+      "output_tokens": 2274,
+      "duration_ms": 19576,
+      "attempts": 1
+    },
+    {
+      "model": "claude-sonnet-5.5",
+      "provider": "copilot",
+      "input_tokens": 10274,
+      "output_tokens": 837,
+      "duration_ms": 11218,
+      "attempts": 1
+    },
+    {
+      "model": "claude-sonnet-5.5",
+      "provider": "copilot",
+      "input_tokens": 5381,
+      "output_tokens": 968,
+      "duration_ms": 10398,
+      "attempts": 1
+    }
+  ],
+  "tool_outcomes": [
+    "analyze_repo:completed",
+    "get_prompt:completed",
+    "save_module_tree:completed",
+    "get_processing_order:completed",
+    "get_prompt:completed",
+    "get_prompt:completed",
+    "read_code_components:completed",
+    "write_doc_file:completed",
+    "get_prompt:completed",
+    "get_prompt:completed",
+    "read_code_components:completed",
+    "write_doc_file:completed",
+    "get_prompt:completed",
+    "get_prompt:completed",
+    "read_code_components:completed",
+    "write_doc_file:completed",
+    "get_prompt:completed",
+    "get_prompt:completed",
+    "read_code_components:completed",
+    "write_doc_file:completed",
+    "edit_doc_file:completed",
+    "get_prompt:completed",
+    "write_doc_file:completed",
+    "get_prompt:completed",
+    "write_doc_file:completed",
+    "edit_doc_file:completed",
+    "edit_doc_file:completed",
+    "close_session:completed"
+  ],
+  "artifact_files": {
+    "concurrency_and_arrays.md": "0142b06034120bd6a59545fc5fcf33f90b36ec31907bdc473c84656ceebf6187",
+    "geometry.md": "7b87e5410a7e6b57a7d129c15e07630fd7cf722bd31204715a2b2590a5dc7fc3",
+    "cache_strategies.md": "4ca49c78454a8cfef347910fa7251268290c9c2bb28954a4f2619022eff57e3f",
+    "overview.md": "246b0e575284c2b45cf946fa7eb745ea7bbca3eec49915e358675b76d78b71fd",
+    "first_module_tree.json": "bfeb0d2c4c7e1bd4c06a318b35537a94137f719f4cf8fce468490ec698725d69",
+    "metadata.json": "fdc2962f17ef21554c9d44562b476107766d2e9756bfbc64c5b3efff4a6dc5ea",
+    "module_tree.json": "bfeb0d2c4c7e1bd4c06a318b35537a94137f719f4cf8fce468490ec698725d69",
+    "decimal_formatting.md": "8061a20bf04920ff6e7a179dbd429bf7f8cbe77d96f531f6372c2e49efeba4de",
+    "internal.md": "1c12c7173dbd8d5b6897fc96f4ba15803e5cdc4bf2a4d4971ca9f9b88322d348"
+  }
+}
